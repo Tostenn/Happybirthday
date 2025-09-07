@@ -35,7 +35,7 @@ class MainActivity : ComponentActivity() {
                      color = MaterialTheme.colorScheme.background
                  ) {
 
-                    GreetingImage("Happy Birthday Sam!", "From Emma")
+                    GreetingImage("Happy Birthday cheick!", "From Emma")
 
                 }
             }
@@ -87,11 +87,18 @@ fun GreetingText(message:String,from: String,modifier: Modifier = Modifier){
 }
 
 
-@Preview(showBackground = true)
+@Preview(showBackground = true, name = "preview")
 @Composable
 fun BirthDayCardPreview() {
     HappyBirthdayTheme {
-        GreetingImage( "Happy Birthday Cheick!", "From Emma")
+        Surface(
+            modifier = Modifier.fillMaxSize(),
+            color = MaterialTheme.colorScheme.background
+        ) {
+
+            GreetingImage("Happy Birthday Cheick!", "From Emma")
+
+        }
     }
 
 }
